@@ -1,0 +1,2 @@
+C:/Users/hesham/StudioProjects/movie_task_bloc_tdd/android/app/.cxx/RelWithDebInfo/v2r2o2u6/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/hesham/StudioProjects/movie_task_bloc_tdd/android/app/.cxx/RelWithDebInfo/v2r2o2u6/arm64-v8a/CMakeFiles/rebuild_cache.dir
